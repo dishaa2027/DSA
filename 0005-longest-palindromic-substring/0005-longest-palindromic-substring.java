@@ -4,7 +4,7 @@ class Solution {
     public String longestPalindrome(String s) {
     char[]chars=s.toCharArray();
 
-    for(int i=0;i<s.length();i++){
+    for(int i=0;i<chars.length;i++){
     expand(chars,i,i);
     expand(chars,i,i+1);
     }
